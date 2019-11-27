@@ -27,7 +27,7 @@ while(list is not empty)
       7. If n was changed, add it to the list if it's not already in there.
    }
 }
-8. Take each gridspace in dist and assign a direction that points to the neighbor with the lowest cost
+8. Take each gridspace in dist and assign a direction that points to the neighbor with the lowest dist
 ```
 # Implementation
 Flow Fields don't scale well. For testing purposes, we can have work with a single flow field, but at some point, something needs to change.
